@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- [EDIT DI SINI: Judul Tab Browser] -->
+    <title>Nakora Cemil's - Mie Lidi Renyah & Lumer</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FDF8F5',       /* Latar belakang utama lembut */
+                        sand: '#F4EBE4',        /* Latar belakang kartu/section kedua */
+                        espresso: '#2C1810',    /* Warna cokelat gelap elegan */
+                        amberfood: '#D97706',   /* Warna aksen keemasan menggugah selera */
+                        terracotta: '#B45309',  /* Warna tombol hover */
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cream text-espresso font-sans antialiased">
+
+    <!-- ==========================================
+         NAVIGASI / HEADER
+    =========================================== -->
+    <header class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-espresso/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Nama Brand -->
+            <a href="#" class="font-serif text-2xl sm:text-3xl font-bold text-espresso tracking-tight">
+                Nakora <span class="text-amberfood italic">Cemil's</span>
+            </a>
+
+            <!-- Menu Navigasi Desktop -->
+            <nav class="hidden md:flex space-x-8 font-medium text-sm">
+                <a href="#beranda" class="hover:text-amberfood transition">Beranda</a>
+                <a href="#tentang" class="hover:text-amberfood transition">Keunggulan</a>
+                <a href="#menu" class="hover:text-amberfood transition">Varian Mie Lidi</a>
+                <a href="#kontak" class="hover:text-amberfood transition">Kontak</a>
+            </nav>
+
+            <!-- Tombol CTA Header -->
+            <!-- [EDIT DI SINI: Ganti [ISI_NOMOR_WA] dengan nomor WhatsApp Anda, contoh: 6281234567890] -->
+            <a href="https://wa.me/[ISI_NOMOR_WA]?text=Halo%20Nakora%20Cemil's,%20saya%20ingin%20memesan%20Mie%20Lidi" target="_blank" 
+               class="bg-espresso text-cream hover:bg-amberfood transition px-5 py-2.5 rounded-full text-sm font-semibold shadow-sm flex items-center gap-2">
+                <i class="fab fa-whatsapp text-lg"></i>
+                <span>Pesan Sekarang</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         HERO SECTION (TAMPILAN UTAMA)
+    =========================================== -->
+    <section id="beranda" class="py-16 md:py-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="inline-block bg-sand text-terracotta font-semibold text-xs uppercase tracking-widest px-3 py-1.5 rounded-full">
+                    Spesialis Mie Lidi Renyah
+                </span>
+                
+                <!-- [EDIT DI SINI: Headline Utama] -->
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-espresso">
+                    Kriuk Mie Lidi Legendaris dengan Balutan Rasa Kekinian
+                </h1>
+                
+                <!-- [EDIT DI SINI: Deskripsi Singkat di Bawah Judul] -->
+                <p class="text-espresso/80 text-base sm:text-lg leading-relaxed">
+                    Dibuat dari adonan pilihan yang digoreng renyah tanpa keras, berpadu dengan 3 varian rasa spesial yang melimpah di setiap helainya.
+                </p>
+
+                <div class="pt-2 flex flex-wrap gap-4">
+                    <a href="#menu" class="bg-amberfood hover:bg-terracotta text-white font-semibold px-7 py-3.5 rounded-full shadow-md transition">
+                        Pilih Varian Rasa
+                    </a>
+                    <a href="#kontak" class="border border-espresso/30 hover:border-espresso text-espresso font-semibold px-7 py-3.5 rounded-full transition">
+                        Hubungi Kami
+                    </a>
+                </div>
+            </div>
+
+            <!-- Gambar Utama Hero -->
+            <div class="relative">
+                <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+                    <!-- [EDIT DI SINI: Ganti [ISI_LINK_GAMBAR_UTAMA] dengan foto kumpulan Mie Lidi Anda, misal: mielidi-hero.jpg] -->
+                    <img src="[ISI_LINK_GAMBAR_UTAMA]" 
+                         onerror="this.src='https://images.unsplash.com/photo-1599490659213-e2b9527bd087?auto=format&fit=crop&w=800&q=80'"
+                         alt="Mie Lidi Nakora Cemil's" 
+                         class="w-full h-full object-cover">
+                </div>
+                <!-- Badge Hiasan -->
+                <div class="absolute -bottom-5 -left-5 bg-white p-4 rounded-2xl shadow-lg border border-sand hidden sm:flex items-center gap-3">
+                    <div class="w-12 h-12 bg-amberfood/10 text-amberfood rounded-full flex items-center justify-center text-xl">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div>
+                        <p class="font-bold text-sm">3 Varian Rasa Spesial</p>
+                        <p class="text-xs text-espresso/60">Renyah, Tidak Keras & Melimpah</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         KEUNGGULAN PRODUK
+    =========================================== -->
+    <section id="tentang" class="bg-sand py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="font-serif text-3xl font-bold mb-3">Kenapa Mie Lidi Nakora Cemil's?</h2>
+                <p class="text-espresso/75 text-sm sm:text-base">Bukan sekadar mie lidi biasa—kami menjaga tekstur kriuk dan takaran bumbu agar pas di setiap gigitan.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-cream p-8 rounded-2xl shadow-sm">
+                    <i class="fas fa-cookie-bite text-2xl text-amberfood mb-4"></i>
+                    <h3 class="font-serif text-xl font-bold mb-2">Tekstur Renyah Pas</h3>
+                    <p class="text-sm text-espresso/75 leading-relaxed">Digoreng dengan teknik khusus menggunakan minyak berkualitas sehingga renyah, ringan, dan tidak keras saat digigit.</p>
+                </div>
+                <div class="bg-cream p-8 rounded-2xl shadow-sm">
+                    <i class="fas fa-layer-group text-2xl text-amberfood mb-4"></i>
+                    <h3 class="font-serif text-xl font-bold mb-2">Bumbu & Glaze Melimpah</h3>
+                    <p class="text-sm text-espresso/75 leading-relaxed">Setiap batang mie lidi terbalut rata oleh bumbu atau saus manis premium tanpa pelit takaran.</p>
+                </div>
+                <div class="bg-cream p-8 rounded-2xl shadow-sm">
+                    <i class="fas fa-box-open text-2xl text-amberfood mb-4"></i>
+                    <h3 class="font-serif text-xl font-bold mb-2">Kemasan Praktis & Aman</h3>
+                    <p class="text-sm text-espresso/75 leading-relaxed">Dikemas dalam box/pouch higienis yang menjaga kerenyahan tetap awet untuk teman belajar, kerja, maupun bersantai.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         KATALOG 3 VARIAN RASA MIE LIDI
+    =========================================== -->
+    <section id="menu" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="text-amberfood font-semibold text-xs uppercase tracking-widest">Menu Andalan</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1 mb-3">3 Varian Rasa Mie Lidi</h2>
+            <p class="text-espresso/75 text-sm sm:text-base">Pilih rasa favoritmu dan klik tombol pesan untuk langsung order melalui WhatsApp.</p>
+        </div>
+
+        <!-- Grid 3 Kartu Varian Rasa -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- ================= VARIAN 1 ================= -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition border border-sand flex flex-col">
+                <div class="relative aspect-[4/3] overflow-hidden bg-sand">
+                    <!-- [EDIT DI SINI: Ganti [ISI_LINK_GAMBAR_VARIAN_1] dengan foto Mie Lidi Varian 1, misal: varian1.jpg] -->
+                    <img src="[ISI_LINK_GAMBAR_VARIAN_1]" 
+                         onerror="this.src='https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=600&q=80'"
+                         alt="Mie Lidi Varian 1" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                    <!-- [EDIT DI SINI: Badge Varian 1] -->
+                    <span class="absolute top-4 left-4 bg-espresso text-cream text-xs font-semibold px-3 py-1 rounded-full">
+                        [ISI_BADGE_1_MISAL: Best Seller]
+                    </span>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <!-- [EDIT DI SINI: Nama Varian 1] -->
+                        <h3 class="font-serif text-xl font-bold text-espresso mb-2">[ISI_NAMA_VARIAN_1_MISAL: Mie Lidi Cokelat Lumer]</h3>
+                        <!-- [EDIT DI SINI: Deskripsi & Berat Varian 1] -->
+                        <p class="text-sm text-espresso/70 mb-4 leading-relaxed">
+                            [ISI_DESKRIPSI_VARIAN_1_MISAL: Mie lidi renyah berpadu dengan balutan saus cokelat pekat yang manis dan lumer di mulut. Netto: 150gr.]
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-sand flex items-center justify-between">
+                        <!-- [EDIT DI SINI: Harga Varian 1] -->
+                        <span class="font-bold text-lg text-terracotta">[ISI_HARGA_1_MISAL: Rp 12.000]</span>
+                        <!-- [EDIT DI SINI: Ganti [ISI_NOMOR_WA] dan [ISI_NAMA_VARIAN_1] pada tautan di bawah] -->
+                        <a href="https://wa.me/[ISI_NOMOR_WA]?text=Halo%20Nakora%20Cemil's,%20saya%20mau%20pesan%20[ISI_NAMA_VARIAN_1]" target="_blank"
+                           class="bg-espresso hover:bg-amberfood text-white text-xs font-semibold px-4 py-2.5 rounded-full transition flex items-center gap-1.5">
+                            <i class="fab fa-whatsapp"></i> Pesan
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= VARIAN 2 ================= -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition border border-sand flex flex-col">
+                <div class="relative aspect-[4/3] overflow-hidden bg-sand">
+                    <!-- [EDIT DI SINI: Ganti [ISI_LINK_GAMBAR_VARIAN_2] dengan foto Mie Lidi Varian 2, misal: varian2.jpg] -->
+                    <img src="[ISI_LINK_GAMBAR_VARIAN_2]" 
+                         onerror="this.src='https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=80'"
+                         alt="Mie Lidi Varian 2" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                    <!-- [EDIT DI SINI: Badge Varian 2] -->
+                    <span class="absolute top-4 left-4 bg-amberfood text-white text-xs font-semibold px-3 py-1 rounded-full">
+                        [ISI_BADGE_2_MISAL: Favorit]
+                    </span>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <!-- [EDIT DI SINI: Nama Varian 2] -->
+                        <h3 class="font-serif text-xl font-bold text-espresso mb-2">[ISI_NAMA_VARIAN_2_MISAL: Mie Lidi Stroberi Creamy]</h3>
+                        <!-- [EDIT DI SINI: Deskripsi & Berat Varian 2] -->
+                        <p class="text-sm text-espresso/70 mb-4 leading-relaxed">
+                            [ISI_DESKRIPSI_VARIAN_2_MISAL: Perpaduan unik mie lidi gurih-renyah dengan lapisan glaze stroberi manis segar yang bikin nagih. Netto: 150gr.]
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-sand flex items-center justify-between">
+                        <!-- [EDIT DI SINI: Harga Varian 2] -->
+                        <span class="font-bold text-lg text-terracotta">[ISI_HARGA_2_MISAL: Rp 12.000]</span>
+                        <!-- [EDIT DI SINI: Ganti [ISI_NOMOR_WA] dan [ISI_NAMA_VARIAN_2] pada tautan di bawah] -->
+                        <a href="https://wa.me/[ISI_NOMOR_WA]?text=Halo%20Nakora%20Cemil's,%20saya%20mau%20pesan%20[ISI_NAMA_VARIAN_2]" target="_blank"
+                           class="bg-espresso hover:bg-amberfood text-white text-xs font-semibold px-4 py-2.5 rounded-full transition flex items-center gap-1.5">
+                            <i class="fab fa-whatsapp"></i> Pesan
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ================= VARIAN 3 ================= -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition border border-sand flex flex-col">
+                <div class="relative aspect-[4/3] overflow-hidden bg-sand">
+                    <!-- [EDIT DI SINI: Ganti [ISI_LINK_GAMBAR_VARIAN_3] dengan foto Mie Lidi Varian 3, misal: varian3.jpg] -->
+                    <img src="[ISI_LINK_GAMBAR_VARIAN_3]" 
+                         onerror="this.src='https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=600&q=80'"
+                         alt="Mie Lidi Varian 3" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                    <!-- [EDIT DI SINI: Badge Varian 3] -->
+                    <span class="absolute top-4 left-4 bg-espresso text-cream text-xs font-semibold px-3 py-1 rounded-full">
+                        [ISI_BADGE_3_MISAL: Spesial]
+                    </span>
+                </div>
+                <div class="p-6 flex-1 flex flex-col justify-between">
+                    <div>
+                        <!-- [EDIT DI SINI: Nama Varian 3] -->
+                        <h3 class="font-serif text-xl font-bold text-espresso mb-2">[ISI_NAMA_VARIAN_3_MISAL: Mie Lidi Matcha Keju]</h3>
+                        <!-- [EDIT DI SINI: Deskripsi & Berat Varian 3] -->
+                        <p class="text-sm text-espresso/70 mb-4 leading-relaxed">
+                            [ISI_DESKRIPSI_VARIAN_3_MISAL: Harmoni rasa manis-pahit khas matcha premium berpadu taburan keju gurih di atas mie lidi renyah. Netto: 150gr.]
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-sand flex items-center justify-between">
+                        <!-- [EDIT DI SINI: Harga Varian 3] -->
+                        <span class="font-bold text-lg text-terracotta">[ISI_HARGA_3_MISAL: Rp 14.000]</span>
+                        <!-- [EDIT DI SINI: Ganti [ISI_NOMOR_WA] dan [ISI_NAMA_VARIAN_3] pada tautan di bawah] -->
+                        <a href="https://wa.me/[ISI_NOMOR_WA]?text=Halo%20Nakora%20Cemil's,%20saya%20mau%20pesan%20[ISI_NAMA_VARIAN_3]" target="_blank"
+                           class="bg-espresso hover:bg-amberfood text-white text-xs font-semibold px-4 py-2.5 rounded-full transition flex items-center gap-1.5">
+                            <i class="fab fa-whatsapp"></i> Pesan
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+         KONTAK & INFORMASI PEMESANAN (FOOTER)
+    =========================================== -->
+    <footer id="kontak" class="bg-espresso text-cream pt-16 pb-10 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 pb-12 border-b border-cream/15">
+                
+                <!-- Kolom 1: Brand -->
+                <div class="space-y-4">
+                    <h3 class="font-serif text-3xl font-bold">
+                        Nakora <span class="text-amberfood italic">Cemil's</span>
+                    </h3>
+                    <p class="text-cream/75 text-sm leading-relaxed">
+                        Spesialis mie lidi renyah dengan racikan rasa premium yang bikin susah berhenti ngemil. Melayani pembelian satuan, paket bundling, maupun reseller.
+                    </p>
+                </div>
+
+                <!-- Kolom 2: Kontak yang Bisa Dihubungi -->
+                <div class="space-y-4">
+                    <h4 class="font-serif text-xl font-semibold text-amberfood">Hubungi Kami</h4>
+                    <ul class="space-y-3 text-sm text-cream/85">
+                        <li class="flex items-center gap-3">
+                            <i class="fab fa-whatsapp text-amberfood text-lg w-5"></i>
+                            <!-- [EDIT DI SINI: Nomor WhatsApp Tampilan] -->
+                            <span>[ISI_NOMOR_WA_TAMPILAN_MISAL: +62 812-3456-7890]</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fab fa-instagram text-amberfood text-lg w-5"></i>
+                            <!-- [EDIT DI SINI: Username Instagram] -->
+                            <span>@[ISI_INSTAGRAM_MISAL: nakoracemils.id]</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="far fa-envelope text-amberfood text-lg w-5"></i>
+                            <!-- [EDIT DI SINI: Alamat Email] -->
+                            <span>[ISI_EMAIL_MISAL: halo@nakoracemils.com]</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt text-amberfood text-lg w-5 mt-1"></i>
+                            <!-- [EDIT DI SINI: Alamat Toko / Lokasi Produksi] -->
+                            <span>[ISI_ALAMAT_LENGKAP_ANDA]</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 3: Jam Operasional & Order -->
+                <div class="space-y-4">
+                    <h4 class="font-serif text-xl font-semibold text-amberfood">Jam Operasional</h4>
+                    <!-- [EDIT DI SINI: Jam Buka Toko] -->
+                    <p class="text-sm text-cream/85">
+                        Senin – Sabtu: 08.00 – 20.00 WIB<br>
+                        Minggu: Pengiriman Libur (Tetap Terima Order)
+                    </p>
+                    <div class="pt-2">
+                        <!-- [EDIT DI SINI: Ganti [ISI_NOMOR_WA] dengan nomor WhatsApp Anda] -->
+                        <a href="https://wa.me/[ISI_NOMOR_WA]?text=Halo%20Nakora%20Cemil's,%20saya%20ingin%20tanya%20order%20Mie%20Lidi" target="_blank"
+                           class="inline-flex items-center gap-2 bg-amberfood hover:bg-terracotta text-white font-semibold text-sm px-6 py-3 rounded-full transition">
+                            <i class="fab fa-whatsapp text-lg"></i> Chat Admin Sekarang
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="pt-8 text-center text-xs text-cream/50">
+                &copy; 2026 Nakora Cemil's. Hak Cipta Dilindungi Undang-Undang.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
